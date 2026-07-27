@@ -5,7 +5,7 @@ const CACHE_VERSION = 'gx-gongkao-v1';
 const CORE = [
   './',
   './index.html',
-  './manifest.webmanifest',
+  './MANIFEST.webmanifest',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-512.png'
